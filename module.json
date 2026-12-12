@@ -1,0 +1,36 @@
+{
+  "id": "musica-de-baldurs-gate-3",
+  "title": "Musica de Baldur's Gate 3",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Eddie Knight",
+      "email": "me@eddieknight.com",
+      "url": "https://linktr.ee/descansocorto",
+      "discord": "eddieknight",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "baldur-s-gate-3-music",
+      "label": "Baldur's Gate 3 Music",
+      "path": "packs/baldur-s-gate-3-music",
+      "type": "Playlist",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    }
+  ],
+  "description": ""
+}
